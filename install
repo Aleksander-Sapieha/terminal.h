@@ -1,0 +1,14 @@
+#!/usr/local/bin/c
+
+// NOTE: This script uses: https://github.com/ryanmjacobs/c to run C wityout needing a separate compilation step
+// Remove the shabang line if not using the c runner
+
+#include <stdio.h>
+#include <stdlib.h>
+
+int main(int argc, char **argv){
+    printf("Installing terminal.h\n");
+    system("sudo install -m 644 src/terminal.h /usr/local/include/sourceguy/terminal.h");
+    printf("Installed terminal.h to /usr/local/include/sourceguy/terminal.h\n");
+    return 0;
+}
