@@ -1,7 +1,7 @@
 #ifndef TERMINAL_H
 #define TERMINAL_H
 
-#define __TERMINAL_H__VERSION 1
+#define __TERMINAL_H_VERSION__ 2
 
 #include <errno.h>
 #include <stdio.h>
