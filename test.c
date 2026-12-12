@@ -11,9 +11,11 @@ int main(){
             return 1;
         }
         if(*key == 'q'){
+            reset_terminal(); // Reset terminal settings before exiting
             break;
         }
         printf("You pressed: %s\n", key);
     }
+    reset_terminal(); // Reset terminal settings before exiting
     return 0;
 }

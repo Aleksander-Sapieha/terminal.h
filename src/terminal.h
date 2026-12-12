@@ -138,6 +138,8 @@ void reset_terminal(void){
     show_cursor();
     set_color(TERMINAL_COLOR_DEFAULT); // Reset text color to default
     set_background_color(TERMINAL_COLOR_DEFAULT); // Reset background color to default
+    set_text_style(TERMINAL_TEXT_DEFAULT); // Reset text style to default
+    fflush(stdout); // Ensure all terminal changes are applied immediately
 }
 
 static int terminal_read_key_byte(char *ch, int timeout){
