@@ -244,6 +244,6 @@ char *detect_key(void){
     return key;
 }
 
-#endif // TERMINAL_H
-
 #endif // TERMINAL_H_IMPLEMENTATION
+
+#endif // TERMINAL_H
