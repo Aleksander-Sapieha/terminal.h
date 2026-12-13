@@ -18,6 +18,8 @@ alternatively, you can manually copy `src/terminal.h` to `/usr/local/include/sou
 Include the header in your C source files:
 
 ```c
+#define TERMINAL_H_IMPLEMENTATION
+
 #include <sourceguy/terminal.h>
 
 int main(){

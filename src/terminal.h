@@ -1,7 +1,11 @@
 #ifndef TERMINAL_H
 #define TERMINAL_H
 
-#define __TERMINAL_H_VERSION__ 2
+#ifdef TERMINAL_H_IMPLEMENTATION
+
+#define __TERMINAL_H_VERSION__ 3
+
+
 
 #include <errno.h>
 #include <stdio.h>
@@ -242,3 +246,5 @@ char *detect_key(void){
 }
 
 #endif // TERMINAL_H
+
+#endif // TERMINAL_H_IMPLEMENTATION
