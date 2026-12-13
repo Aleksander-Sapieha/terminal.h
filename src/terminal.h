@@ -1,20 +1,6 @@
 #ifndef TERMINAL_H
 #define TERMINAL_H
 
-#ifdef TERMINAL_H_IMPLEMENTATION
-
-#define __TERMINAL_H_VERSION__ 3
-
-
-
-#include <errno.h>
-#include <stdio.h>
-#include <sys/ioctl.h>
-#include <sys/select.h>
-#include <string.h>
-#include <termios.h>
-#include <unistd.h>
-
 #define TERMINAL_COLOR_RED "red"
 #define TERMINAL_COLOR_GREEN "green"
 #define TERMINAL_COLOR_YELLOW "yellow"
@@ -33,6 +19,19 @@
 #define TERMINAL_KEY_DOWN "down"
 #define TERMINAL_KEY_RIGHT "right"
 #define TERMINAL_KEY_LEFT "left"
+
+#ifdef TERMINAL_H_IMPLEMENTATION
+
+#define __TERMINAL_H_VERSION__ 4
+
+#include <errno.h>
+#include <stdio.h>
+#include <sys/ioctl.h>
+#include <sys/select.h>
+#include <string.h>
+#include <termios.h>
+#include <unistd.h>
+
 
 double get_terminal_width(void){
     struct winsize w;
